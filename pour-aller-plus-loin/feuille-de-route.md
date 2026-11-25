@@ -15,31 +15,46 @@ icon: calendar
 {% step %}
 ### **Septembre 2026**
 
-* Génération de Docs par L'Assistant (export vers [Docs, la solution d'édition de texte collaborative de la Suite Numérique](https://docs.numerique.gouv.fr/))
-* Génération de _slides_ par L'Assistant
+* Génération de Docs par L'Assistant (export vers [Docs, la solution d'édition de texte collaborative de LaSuite](https://docs.numerique.gouv.fr/))
+* Génération de _slides_ par L'Assistant (en beta fermée)
 * Début de l'expérimentation d'intégration du MCP DataGouv, dans le cadre d'un programme beta ouvert à partir du 30 septembre
 {% endstep %}
 
 {% step %}
 ### Octobre 2026
 
-* Import de documents directement depuis [Fichiers](https://fichiers.numerique.gouv.fr/)
-* Import de documents directement depuis [Docs](https://docs.numerique.gouv.fr/)
-* Amélioration de la recherche internet
+* Généralisation du MCP DataGouv
+* Amélioration de la recherche internet : _Migration vers une solution plus souveraine et améliorations de performance._
+* Améliorations de sécurité
 {% endstep %}
 
 {% step %}
 ### Novembre 2026
 
-* Partage de Projets entre agents : _les agents pourront partager les projets avec leurs collègues. Ce partage ne portera que sur les prompts et documents, les conversations liées au projet resteront strictement privées._
-* Analyse de données tabulaire : _L'Assistant disposera d'un outil permettant d'effectuer des calculs formels sur des données de type csv ou pptx._
+* Import de documents directement depuis [Docs](https://docs.numerique.gouv.fr/)
+* Analyse de données tabulaires et génération de graphiques
+* Ouverture de la génération de _slides_
 {% endstep %}
 
 {% step %}
 ### Décembre 2026
 
-* Citations ligne par ligne (mode liseuse)
-* Refonte du harnais de L'Assistant: _Amélioration du protocole suivi par L'Assistant pour correctement traiter les requêtes en s'appuyant sur tous les outils à sa disposition et suivre rigoureusement les étapes imposées par l'utilisateur._
+* Intégration d'autres serveurs MCP
+* Partage de Projets
+* Refonte et amélioration du harnais et du RAG
+* Augmentation de la taille des bases documentaires (RAG)
+{% endstep %}
+
+{% step %}
+### 2027 (en cours de finalisation)
+
+* Connexion à d'autres serveurs MCP
+* Connexion à d'autres outils LaSuite
+* Garde-fous et sécurité
+* Ajout d'une mémoire
+* Ajout de &#x73;_&#x6B;ills_
+* Capacité de prompter à la voix
+* Exécution de code
 {% endstep %}
 {% endstepper %}
 
