@@ -17,6 +17,7 @@
   * [Organiser son travail avec la fonction Projet dans l’Assistant](guides-pratiques/fiches-reflexes/organiser-son-travail-avec-la-fonction-projet-dans-lassistant.md)
   * [Exporter vos réponses en clic de L’Assistant vers Docs](guides-pratiques/fiches-reflexes/exporter-vos-reponses-en-clic-de-lassistant-vers-docs.md)
   * [Activer la rercherche internet dans L'Assistant](guides-pratiques/fiches-reflexes/activer-la-rercherche-internet-dans-lassistant.md)
+  * [Générer des graphiques dans  L’Assistant](guides-pratiques/fiches-reflexes/generer-des-graphiques-dans-lassistant.md)
 
 ## Dépannage
 
