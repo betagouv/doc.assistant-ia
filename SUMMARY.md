@@ -3,6 +3,7 @@
 ## Pour commencer
 
 * [Documentation utilisateurs](README.md)
+* [L'Assistant en bref](pour-commencer/lassistant-en-bref.md)
 * [Bien démarrer](pour-commencer/guide-rapide.md)
 
 ## Guides pratiques
@@ -16,7 +17,7 @@
   * [Extraire des informations d'un document](guides-pratiques/fiches-reflexes/extraire-des-informations-dun-document.md)
   * [Organiser son travail avec la fonction Projet dans l’Assistant](guides-pratiques/fiches-reflexes/organiser-son-travail-avec-la-fonction-projet-dans-lassistant.md)
   * [Exporter vos réponses en clic de L’Assistant vers Docs](guides-pratiques/fiches-reflexes/exporter-vos-reponses-en-clic-de-lassistant-vers-docs.md)
-  * [Activer la rercherche internet dans L'Assistant](guides-pratiques/fiches-reflexes/activer-la-rercherche-internet-dans-lassistant.md)
+  * [Activer la recherche internet dans L'Assistant](guides-pratiques/fiches-reflexes/activer-la-recherche-internet-dans-lassistant.md)
   * [Générer des graphiques dans  L’Assistant](guides-pratiques/fiches-reflexes/generer-des-graphiques-dans-lassistant.md)
 
 ## Dépannage
