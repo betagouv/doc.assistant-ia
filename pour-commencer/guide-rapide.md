@@ -23,8 +23,8 @@ C'est ici qu'apparaitront les messages de l'Assistant au fur et à mesure de vos
 Le second élément de l'interface est la barre lattérale de gauche, ou vous trouverez 3 sections :&#x20;
 
 * **Les boutons d'action** : nouvelle conversation, recherche, et nouveau projet;
-* **Les projets** : vous trouverez ici les projets que vous avez configuré;
-* **Les conversations** : vous y trouverez toutes les conversations démarées à la volée sans être rattachées à un projet.
+* **Les projets** : vous trouverez ici les projets que vous avez configurés;
+* **Les conversations** : vous y trouverez toutes les conversations démarrées à la volée sans être rattachées à un projet.
 
 <figure><img src="../.gitbook/assets/Capture d’écran 2026-06-25 à 14.29.15.png" alt=""><figcaption></figcaption></figure>
 
