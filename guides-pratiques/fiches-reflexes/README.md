@@ -13,7 +13,7 @@ Pour mieux comprendre les fonctionnalités de L'Assistant, découvrez nos fiches
 * [organiser-son-travail-avec-la-fonction-projet-dans-lassistant.md](organiser-son-travail-avec-la-fonction-projet-dans-lassistant.md "mention")
 * [exporter-vos-reponses-en-clic-de-lassistant-vers-docs.md](exporter-vos-reponses-en-clic-de-lassistant-vers-docs.md "mention")
 * [activer-la-recherche-internet-dans-lassistant.md](activer-la-recherche-internet-dans-lassistant.md "mention")
-* [Générer des graphiques dans L'Assistant](https://app.gitbook.com/o/-LrIsEqqjEjdRXwfHPAD/sites/site_hmLlH/s/CHYOyJVWgymiHRO07sl0/~/edit/~/changes/68/guides-pratiques/fiches-reflexes/generer-des-graphiques-dans-lassistant)
+* [Générer des graphiques dans L'Assistant ](https://guides.ia.numerique.gouv.fr/assistant-ia/guides-pratiques/fiches-reflexes/generer-des-graphiques-dans-lassistant)
 
 
 
