@@ -13,6 +13,7 @@
 * [Recherche web](guides-pratiques/recherche-web.md)
 * [Résumé automatique](guides-pratiques/resume.md)
 * [Fiches réflexes](guides-pratiques/fiches-reflexes/README.md)
+  * [Extraire des informations d'un Docs dans L'Assistant](guides-pratiques/fiches-reflexes/extraire-des-informations-dun-docs-dans-lassistant.md)
   * [Rédiger son premier prompt](guides-pratiques/fiches-reflexes/rediger-son-premier-prompt.md)
   * [Extraire des informations d'un document](guides-pratiques/fiches-reflexes/extraire-des-informations-dun-document.md)
   * [Organiser son travail avec la fonction Projet dans l’Assistant](guides-pratiques/fiches-reflexes/organiser-son-travail-avec-la-fonction-projet-dans-lassistant.md)
